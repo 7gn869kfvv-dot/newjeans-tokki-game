@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewJeans Tokki Game</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        #game-canvas {
+            background-color: #ffc0cb; /* 标志性的 NewJeans 粉色背景 */
+            border: 4px solid #fff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="game-canvas" width="800" height="600"></canvas>
+
+    <script>
+        // 简单测试代码：证明我们的游戏画布正常工作了
+        const canvas = document.getElementById('game-canvas');
+        const ctx = canvas.getContext('2d');
+        
+        // 画一个代表兔子的白色方块（之后我们会换成像素兔子图片）
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(100, 450, 50, 50); 
+        
+        // 写一行字
+        ctx.fillStyle = '#222';
+        ctx.font = '30px Arial';
+        ctx.fillText("NewJeans Tokki 冒险即将开始！", 50, 100);
+    </script>
+</body>
+</html>
